@@ -4,7 +4,7 @@
   margin: 10px;
   border: 5px solid #017317;
   display: grid;
-  grid-template-rows: auto auto auto; 
+  grid-template-rows: auto auto auto;
   gap: 10px;
 }
 
@@ -15,7 +15,6 @@
   border: 5px solid #000ef8;
   display: grid;
   grid-template-columns: 1fr 2fr 1fr; 
-  gap: 0px; 
 }
 
 .header-container {
@@ -33,7 +32,7 @@
   border: 5px solid #fa766c;
   height: 100px;
   display: grid;
-  grid-template-columns: 1fr 1fr; 
+  grid-template-columns: 1fr 1fr;
 }
 
 .header-container2-content {
@@ -48,7 +47,7 @@
 
 .body {
   display: grid;
-  grid-template-columns: 1fr 1fr; 
+  grid-template-columns: 1fr 1fr;
 }
 
 .body-container {
@@ -60,7 +59,6 @@
 }
 
 .body-container2 {
-  height: 300px;
   display: grid;
   grid-template-rows: 1fr 1fr;
 }
@@ -70,7 +68,7 @@
   padding: 20px;
   margin: 10px;
   border: 5px solid #a2252a;  
-  height: 140px; 
+  height: 140px;
 }
 
 .footer {
